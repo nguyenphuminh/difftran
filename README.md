@@ -2,6 +2,8 @@
 
 Difftran is an esoteric programming language inspired by Fractran, utilizing multiplication and differentiation rather than multiplying with fractions, hence the name "Difftran".
 
+Also check it out on [esolangs.org](https://esolangs.org/wiki/Difftran).
+
 ### Basics
 
 State in Difftran is represented as a function containing powers of variables multiplied together, e.g `3 x^2 y^3 z^4`. In a Difftran program, you would define the state at the top of the program's code, for example:
