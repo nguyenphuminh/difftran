@@ -1,0 +1,33 @@
+{
+  "name": "difftran",
+  "version": "0.1.0",
+  "description": "An esolang inspired by Fractran based on multiplication and differentiation",
+  "keywords": [
+    "difftran",
+    "fractran",
+    "esolang",
+    "interpreter",
+    "runtime",
+    "math"
+  ],
+  "homepage": "https://github.com/nguyenphuminh/difftran#readme",
+  "bugs": {
+    "url": "https://github.com/nguyenphuminh/difftran/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nguyenphuminh/difftran.git"
+  },
+  "license": "MIT",
+  "author": "nguyenphuminh",
+  "type": "commonjs",
+  "main": "interpreter.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "interpreter.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
